@@ -1,13 +1,13 @@
 <!-- HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1424&height=190&section=header&text=DORSA&fontSize=58&fontColor=E8F0FA&fontAlignY=43&desc=FRONTEND%20DEVELOPER%20%7C%20CREATIVE%20BUILDER&descSize=14&descAlignY=68&descColor=AFC5DF" width="100%" alt="Dorsa — Frontend Developer" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=050A12&height=190&section=header&text=DORSA&fontSize=58&fontColor=F1F4F8&fontAlignY=43&desc=FRONTEND%20DEVELOPER%20%7C%20CREATIVE%20BUILDER&descSize=14&descAlignY=68&descColor=9AAABD" width="100%" alt="Dorsa — Frontend Developer" />
 
 <br/>
 
 **Building thoughtful interfaces. Learning every day. Turning ideas into experiences.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-dorsadev0-14243B?style=flat-square&logo=github&logoColor=E8F0FA)](https://github.com/dorsadev0)
+[![GitHub](https://img.shields.io/badge/GitHub-dorsadev0-0B1420?style=flat-square&logo=github&logoColor=E5EAF0)](https://github.com/dorsadev0)
 
 </div>
 
@@ -25,12 +25,10 @@ Hi, I'm **Dorsa** — an aspiring frontend developer who enjoys creating modern,
 
 <div align="left">
 
-![HTML5](https://img.shields.io/badge/HTML5-14243B?style=for-the-badge&logo=html5&logoColor=E8F0FA)
-![CSS3](https://img.shields.io/badge/CSS3-14243B?style=for-the-badge&logo=css3&logoColor=E8F0FA)
-![JavaScript](https://img.shields.io/badge/JavaScript-14243B?style=for-the-badge&logo=javascript&logoColor=E8F0FA)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-14243B?style=for-the-badge&logo=tailwindcss&logoColor=E8F0FA)
-![Git](https://img.shields.io/badge/Git-14243B?style=for-the-badge&logo=git&logoColor=E8F0FA)
-![GitHub](https://img.shields.io/badge/GitHub-14243B?style=for-the-badge&logo=github&logoColor=E8F0FA)
+![HTML5](https://img.shields.io/badge/HTML5-0B1420?style=for-the-badge&logo=html5&logoColor=DCE4ED)
+![JavaScript](https://img.shields.io/badge/JavaScript-0B1420?style=for-the-badge&logo=javascript&logoColor=DCE4ED)
+![Git](https://img.shields.io/badge/Git-0B1420?style=for-the-badge&logo=git&logoColor=DCE4ED)
+![GitHub](https://img.shields.io/badge/GitHub-0B1420?style=for-the-badge&logo=github&logoColor=DCE4ED)
 
 </div>
 
@@ -39,23 +37,21 @@ Hi, I'm **Dorsa** — an aspiring frontend developer who enjoys creating modern,
 ### 01 · Diamond Gallery
 A modern fashion gallery showcasing women's clothing collections through a clean and elegant interface.
 
-- **Built with:** HTML, CSS, JavaScript, Tailwind CSS
 - **Live demo:** [View website](https://dorsadev0.github.io/diamond-gallery/)
 - **Source code:** [View repository](https://github.com/dorsadev0/diamond-gallery)
 
 ### 02 · Travel Website
 A web project inspired by travel and destination discovery.
 
-- **Built with:** HTML, CSS, JavaScript, Tailwind CSS
 - **Source code:** [View repository](https://github.com/dorsadev0/travel-Website)
 
 ## GITHUB OVERVIEW
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=dorsadev0&show_icons=true&hide_border=true&bg_color=0B1424&title_color=E8F0FA&text_color=AFC5DF&icon_color=8FA9C6&include_all_commits=true" alt="Dorsa's GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=dorsadev0&show_icons=true&hide_border=true&bg_color=050A12&title_color=E8EDF3&text_color=9AAABD&icon_color=71849A&include_all_commits=true" alt="Dorsa's GitHub statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dorsadev0&layout=compact&hide_border=true&bg_color=0B1424&title_color=E8F0FA&text_color=AFC5DF" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dorsadev0&layout=compact&hide_border=true&bg_color=050A12&title_color=E8EDF3&text_color=9AAABD" alt="Most used languages" />
 
 </div>
 
