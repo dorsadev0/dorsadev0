@@ -1,13 +1,13 @@
 <!-- HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=050A12&height=190&section=header&text=DORSA&fontSize=58&fontColor=F1F4F8&fontAlignY=43&desc=FRONTEND%20DEVELOPER%20%7C%20CREATIVE%20BUILDER&descSize=14&descAlignY=68&descColor=9AAABD" width="100%" alt="Dorsa — Frontend Developer" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=05070B&height=270&section=header&text=DORSA&fontSize=64&fontColor=F1F4F8&fontAlignY=42&desc=FRONTEND%20DEVELOPER%20%7C%20CREATIVE%20BUILDER&descSize=15&descAlignY=62&descColor=9AAABD" width="100%" alt="Dorsa — Frontend Developer" />
 
 <br/>
 
 **Building thoughtful interfaces. Learning every day. Turning ideas into experiences.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-dorsadev0-0B1420?style=flat-square&logo=github&logoColor=E5EAF0)](https://github.com/dorsadev0)
+[![GitHub](https://img.shields.io/badge/GitHub-dorsadev0-080C12?style=flat-square&logo=github&logoColor=E5EAF0)](https://github.com/dorsadev0)
 
 </div>
 
@@ -25,10 +25,10 @@ Hi, I'm **Dorsa** — an aspiring frontend developer who enjoys creating modern,
 
 <div align="left">
 
-![HTML5](https://img.shields.io/badge/HTML5-0B1420?style=for-the-badge&logo=html5&logoColor=DCE4ED)
-![JavaScript](https://img.shields.io/badge/JavaScript-0B1420?style=for-the-badge&logo=javascript&logoColor=DCE4ED)
-![Git](https://img.shields.io/badge/Git-0B1420?style=for-the-badge&logo=git&logoColor=DCE4ED)
-![GitHub](https://img.shields.io/badge/GitHub-0B1420?style=for-the-badge&logo=github&logoColor=DCE4ED)
+![HTML5](https://img.shields.io/badge/HTML5-080C12?style=for-the-badge&logo=html5&logoColor=DCE4ED)
+![JavaScript](https://img.shields.io/badge/JavaScript-080C12?style=for-the-badge&logo=javascript&logoColor=DCE4ED)
+![Git](https://img.shields.io/badge/Git-080C12?style=for-the-badge&logo=git&logoColor=DCE4ED)
+![GitHub](https://img.shields.io/badge/GitHub-080C12?style=for-the-badge&logo=github&logoColor=DCE4ED)
 
 </div>
 
@@ -49,9 +49,9 @@ A web project inspired by travel and destination discovery.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=dorsadev0&show_icons=true&hide_border=true&bg_color=050A12&title_color=E8EDF3&text_color=9AAABD&icon_color=71849A&include_all_commits=true" alt="Dorsa's GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=dorsadev0&show_icons=true&hide_border=true&bg_color=05070B&title_color=E8EDF3&text_color=9AAABD&icon_color=71849A&include_all_commits=true" alt="Dorsa's GitHub statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dorsadev0&layout=compact&hide_border=true&bg_color=050A12&title_color=E8EDF3&text_color=9AAABD" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dorsadev0&layout=compact&hide_border=true&bg_color=05070B&title_color=E8EDF3&text_color=9AAABD" alt="Most used languages" />
 
 </div>
 
