@@ -1,7 +1,7 @@
 <!-- HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=05070B&height=270&section=header&text=DORSA&fontSize=64&fontColor=F1F4F8&fontAlignY=42&desc=FRONTEND%20DEVELOPER%20%7C%20CREATIVE%20BUILDER&descSize=15&descAlignY=62&descColor=9AAABD" width="100%" alt="Dorsa — Frontend Developer" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:182333,45:0B111B,75:05080D,100:000000&height=290&section=header&text=DORSA&fontSize=70&fontColor=F1F4F8&fontAlignY=42&desc=FRONTEND%20DEVELOPER%20%7C%20CREATIVE%20BUILDER&descSize=15&descAlignY=62&descColor=AAB7C7" width="100%" alt="Dorsa — Frontend Developer" />
 
 <br/>
 
